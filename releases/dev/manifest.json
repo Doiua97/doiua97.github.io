@@ -1,0 +1,11 @@
+{
+  "environment": "dev",
+  "contract": 1,
+  "version": "0.1.1",
+  "minInstaller": "0.1.1",
+  "modules": {
+    "window-mode": "0.2.0"
+  },
+  "package": "releases/dev/0.1.1/doiua-addons.js",
+  "sha256": "55bdf5d93082587c55da43a7782450f71997ee5d5d5a4b0b87fc3744c16d903f"
+}
