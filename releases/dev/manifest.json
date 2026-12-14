@@ -1,15 +1,15 @@
 {
   "environment": "dev",
   "contract": 1,
-  "version": "0.1.24",
+  "version": "0.1.25",
   "minInstaller": "0.1.1",
   "modules": {
-    "deposit": "0.5.0",
+    "deposit": "0.5.1",
     "dobijara": "0.1.0",
     "enhancer": "0.1.10",
-    "inventory": "0.6.1",
+    "inventory": "0.6.2",
     "window-mode": "0.2.1"
   },
-  "package": "releases/dev/0.1.24/doiua-addons.js",
-  "sha256": "d5f0cd1102762fdaded4d084165d8d8d0d35199fe82a6a0c7b9aaca33325a399"
+  "package": "releases/dev/0.1.25/doiua-addons.js",
+  "sha256": "2f9289a1970f1d18b6f4c520f1e8ee511f9b058173abf6df02da6ba8a00236da"
 }
